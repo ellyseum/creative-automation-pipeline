@@ -49,7 +49,7 @@ export const ProductSchema = z.object({
 });
 
 // --- Full brief ---
-// The brief must have at least 2 products (per assignment requirements).
+// The brief must have at least 2 products (a campaign needs more than one product).
 
 export const BriefSchema = z.object({
   brand: BrandSchema,
