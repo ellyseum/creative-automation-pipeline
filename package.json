@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@azure/storage-blob": "^12.31.0",
-    "@google/genai": "^1.50.0",
+    "@google/genai": "^3.9.0",
     "@napi-rs/canvas": "^0.1.63",
     "commander": "^14.0.0",
     "dotenv": "^17.4.0",
