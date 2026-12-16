@@ -5,9 +5,9 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![ESM](https://img.shields.io/badge/module-ESM-f7df1e?logo=javascript&logoColor=black)](https://nodejs.org/api/esm.html)
 [![Tested with Vitest](https://img.shields.io/badge/tested_with-vitest-6E9F18?logo=vitest&logoColor=white)](https://vitest.dev)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](#license)
+[![License](https://img.shields.io/github/license/ellyseum/creative-automation-pipeline)](LICENSE)
 
-AI-powered CLI tool that generates social ad creatives from a campaign brief. Takes a YAML brief with brand guidelines, products, and campaign message — produces composited ad creatives across multiple aspect ratios with brand compliance and legal checks built in.
+A proof-of-concept CLI that generates social ad creatives from a YAML campaign brief (brand guidelines, products, campaign message) and composites them at 1:1, 9:16 and 16:9 with brand and legal checks. Its LLM and image steps call Google's hosted Gemini and Imagen APIs, which are closed models that need an API key; a stub mode runs the whole pipeline offline with placeholder images.
 
 ## PoC Scope
 
@@ -22,7 +22,7 @@ This is a time-boxed proof of concept. The primary deliverable is the CLI pipeli
 
 The web UI, Azurite integration, CI, Playwright tests, and provider adapters are included as **demo accelerators and integration signals**, not production-complete services. 
 
-Once the core CLI assignment was complete, the remaining timebox was used for bonus polish and demoability.
+Once the core CLI was complete, the remaining timebox was used for bonus polish and demoability.
 
 ## Quick Start
 
@@ -50,7 +50,7 @@ Produces placeholder images — useful for reviewing pipeline structure without 
 
 | Area | Status | Notes |
 |------|--------|-------|
-| CLI pipeline | **Complete** | Main assignment path. Runs locally with real or stub providers. |
+| CLI pipeline | **Complete** | Main path. Runs locally with real or stub providers. |
 | YAML brief parsing | **Complete** | Validated with zod. |
 | Asset reuse | **Complete** | Explicit `hero_asset` override is respected; RAG library search supports reuse/hybrid/generate strategy. |
 | Missing asset generation | **Complete** | Imagen adapter implemented; stub generation path covered by automated tests. |
@@ -287,7 +287,7 @@ Husky enforces code quality on every commit:
 
 ## Development Notes
 
-Built as a time-boxed PoC. The core CLI assignment was completed first (~2h10m), satisfying the minimum requirements and covering the listed nice-to-haves at PoC depth. The remaining timebox was used for cleanup, polish, bug fixes and demo accelerators: web UI, API wrapper, integration tests, Playwright coverage, CI, and README polish. 
+Built as a time-boxed PoC. The core CLI was completed first (~2h10m), satisfying the minimum requirements and covering the listed nice-to-haves at PoC depth. The remaining timebox was used for cleanup, polish, bug fixes and demo accelerators: web UI, API wrapper, integration tests, Playwright coverage, CI, and README polish. 
 
 The git commit window from initial scaffold to final polish is just under 3 hours.
 
@@ -325,3 +325,11 @@ Architecture and design planning was done before the first commit to keep the im
 - **Webhook triggers** -- Trigger runs from DAM or blob-storage uploads.
 - **Production frontend** -- Replace the simple HTML UI with React + Tailwind + shadcn/ui, YAML validation, asset upload, and live progress via SSE.
 - **Blue/green deployments** -- Add Dockerfile, deploy to Azure Container Apps or ECS with health check endpoint and zero-downtime rollout.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
+
+## Author
+
+[ellyseum](https://github.com/ellyseum). This repository does not accept outside contributions; issues are welcome. Security reports go through the repository's Security tab ("Report a vulnerability"); see [SECURITY.md](SECURITY.md).
