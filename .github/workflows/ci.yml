@@ -60,7 +60,7 @@ jobs:
           IMAGE_PROVIDER: stub
 
   playwright:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: build-and-test
 
     steps:
