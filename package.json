@@ -1,6 +1,7 @@
 {
   "name": "creative-automation-pipeline",
   "version": "1.0.0",
+  "license": "MIT",
   "description": "AI-powered creative automation pipeline for scalable social ad campaigns",
   "type": "module",
   "engines": {
